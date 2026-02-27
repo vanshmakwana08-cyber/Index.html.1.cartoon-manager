@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartoon Hub - Your Cartoon Directory</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>🎨 Cartoon Hub</h1>
+            <p class="subtitle">Discover and manage your favorite cartoons</p>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="navbar">
+            <button class="nav-btn active" data-filter="all">All Cartoons</button>
+            <button class="nav-btn" data-filter="comedy">Comedy</button>
+            <button class="nav-btn" data-filter="adventure">Adventure</button>
+            <button class="nav-btn" data-filter="horror">Horror</button>
+            <button class="nav-btn" data-filter="action">Action</button>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Add New Cartoon Section -->
+            <section class="add-cartoon-section">
+                <h2>Add New Cartoon</h2>
+                <form id="cartoonForm" class="cartoon-form">
+                    <div class="form-group">
+                        <label for="cartoonName">Cartoon Name:</label>
+                        <input type="text" id="cartoonName" required placeholder="e.g., The Simpsons">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="category">Category:</label>
+                        <select id="category" required>
+                            <option value="">Select Category</option>
+                            <option value="comedy">Comedy</option>
+                            <option value="adventure">Adventure</option>
+                            <option value="horror">Horror</option>
+                            <option value="action">Action</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="platform">Platform:</label>
+                        <input type="text" id="platform" required placeholder="e.g., Netflix">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pricing">Pricing:</label>
+                        <select id="pricing" required>
+                            <option value="">Select Pricing</option>
+                            <option value="free">Free</option>
+                            <option value="paid">Paid</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="description">Description (Optional):</label>
+                        <textarea id="description" placeholder="Add a brief description..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Add Cartoon</button>
+                </form>
+            </section>
+
+            <!-- Cartoons Display Section -->
+            <section class="cartoons-section">
+                <h2>Cartoons Library</h2>
+                <div id="cartoonsList" class="cartoons-grid">
+                    <!-- Cartoons will be displayed here -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
